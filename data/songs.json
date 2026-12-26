@@ -182,6 +182,13 @@
     "timeSignature": "4/4 time"
   },
   {
+    "title": "As the World Shakes",
+    "url": "charts/A/as-the-world-shakes.html",
+    "ccli": "7025100",
+    "bpm": "85",
+    "timeSignature": "4/4 time"
+  },
+  {
     "title": "As We Gather",
     "url": "charts/A/as-we-gather.html",
     "ccli": "35469",
@@ -557,6 +564,13 @@
     "title": "Fall (Holy Spirit come in power)",
     "url": "charts/F/fall-holy-spirit-come-in-power.html",
     "ccli": "3367591"
+  },
+  {
+    "title": "Firm Foundation",
+    "url": "charts/F/firm-foundation.html",
+    "ccli": "7188203",
+    "bpm": "150",
+    "timeSignature": "6/8 time"
   },
   {
     "title": "For All You've Done",
@@ -1276,6 +1290,10 @@
     "ccli": "7241154",
     "bpm": "74",
     "timeSignature": "4/4 time"
+  },
+  {
+    "title": "Made For This",
+    "url": "charts/M/made-for-this.html",
   },
   {
     "title": "Made Me Glad",
